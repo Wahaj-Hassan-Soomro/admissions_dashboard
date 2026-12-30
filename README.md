@@ -1,5 +1,5 @@
 # Admissions dashboard
-Author: Muhammad Arslan
+Author: Wahaj Hassan Soomro
 
 Run: python dashboard.py   (creates dashboard.png)
 
